@@ -1,0 +1,706 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #d1ffa9;
+}
+.site {
+  display: flex;
+  flex-direction: column;
+}
+.tela-login {
+  display: none;
+  width: 420px;
+  background: transparent;
+  border: 2px solid #515151;
+  backdrop-filter: blur(20px);
+  align-items: center;
+  justify-content: center;
+}
+.navegação {
+  background: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8x;
+  padding: 16px 24px;
+}
+.Calculo-botao {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 150%;
+  display: flex;
+  color: #2f3f28;
+  background: #ffffff;
+  border: none;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+.calculo-botao-imagem {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+.Tipos-botao {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  display: flex;
+  background: #ffffff;
+  border: none;
+  color: #2f3f28;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+.Inicio-botao {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  display: flex;
+  background: #ffffff;
+  border: none;
+  color: #2f3f28;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+.Calculo-botao::before,
+.Tipos-botao::before,
+.Inicio-botao::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+.Calculo-botao:hover::before,
+.Tipos-botao:hover::before,
+.Inicio-botao:hover::before {
+  width: 100%;
+}
+.Acessar-botao {
+  display: flex;
+  padding: 14px 24px;
+  background: #2f3f28;
+  box-shadow: 0px 1px 2px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  color: #ffffff;
+  white-space: nowrap;
+  margin-right: 115px;
+  cursor: pointer;
+}
+.Barra1,
+.Barra2,
+.Barra3 {
+  height: 24px;
+  background: #9ab38f; /*Ver a cor*/
+  margin: 0 8px;
+}
+.menu-mobile {
+  display: none;
+}
+.btn-abrir-menu i {
+  display: none;
+}
+.imagem-alimentos,
+.imagem-alimentos-variado {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+.titulo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 77px;
+  letter-spacing: -0.02em;
+  color: #678962;
+}
+.funcoes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+.calculo,
+.dieta,
+.assistente {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.titulo-calculo,
+.titulo-assistente,
+.titulo-dieta {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 150%;
+  color: #7b9f7c;
+  margin-top: 163px;
+  margin-bottom: 14px;
+}
+.paragrafo-calculo,
+.paragrafo-assistente,
+.paragrafo-dieta {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  display: flex;
+  letter-spacing: 0.06px;
+  color: #575757;
+  margin-bottom: 32px;
+  word-wrap: break-word;
+  white-space: normal;
+}
+.sobre {
+  margin-top: 250px;
+}
+
+.introducao-sobre,
+.objetivo-sobre,
+.Sobre-Nos {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600px;
+  font-size: 40px;
+  line-height: 48px;
+  text-align: center;
+  letter-spacing: -0.02em;
+  display: flex;
+  justify-content: start;
+  margin-left: 40px;
+  color: #5a7756;
+  margin-bottom: 32px;
+}
+.paragrafo-sobre,
+.paragrafo-objetivo,
+.paragrafo-sobre-nos {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400px;
+  font-size: 20px;
+  line-height: 150%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4c7d45;
+  margin-bottom: 32px;
+  background-color: #f0ffe3;
+  border-radius: 15px;
+  padding: 60px;
+  /* Percebe-se uma crescente no percentual do consumo de alimentos ultraprocessados, os chamados fast foods, alguns dos fatores que podem ter acarretado nesse aumento se derem devido a praticidade de realizar uma refeição durante a falta de tempo em decorrência de uma rotina agitada. Esses alimentos, principalmente a carne vermelha, tem uma demanda muito grande de recursos naturais e ambientais para serem produzidos, emitindo valores consideráveis de gases de efeito estufa na atmosfera, sendo esses, 19% de todos os gases emitidos, assim como demandam uma alta quantia de água para produção quando comparados com os outros alimentos e demandando grandes quantidades de terra, que estão associados diretamente com o desflorestamento e a perda da biodiversidade. */
+}
+.fundo-paragrafo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 40px;
+}
+.redes-sociais {
+  margin-top: 104px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-left: 25px;
+}
+.Sobre-nos {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 150%;
+  color: #000000;
+  margin-left: 18px;
+}
+.paragrafo-redes-sociais {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  /* idêntico à altura da caixa ou 30px */
+  display: flex;
+  align-items: center;
+  color: #828282;
+  margin-left: 18px;
+}
+.imagem-redes-sociais {
+  margin-left: 18px;
+}
+.pagina-inicial {
+  display: none;
+}
+.Pagina-calculo {
+  display: none;
+}
+.Pagina-dietas {
+  display: none;
+}
+.ativa {
+  display: block;
+}
+.informacoes-calculo {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  margin-top: 119px;
+}
+.titulo-calculo-basal {
+  margin-left: 87px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 120%;
+  color: #5a7756;
+}
+.subtitulo-calculo-basal {
+  margin-left: 87px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+  display: flex;
+  align-items: center;
+  color: #7b9f7c;
+}
+.paragrafo-calculo-basal {
+  margin-left: 110px;
+  margin-top: 30px;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+  display: flex;
+  align-items: center;
+  color: #7b9f7c;
+}
+.vamos-calcular {
+  margin-left: 87px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 120%;
+  color: #5a7756;
+  margin-top: 83px;
+}
+.dados {
+  display: flex;
+  flex-direction: row;
+  gap: 75px;
+  margin-top: 116px;
+  margin-left: 101px;
+}
+.coluna-um,
+.coluna-dois,
+.coluna-tres {
+  display: flex;
+  flex-direction: column;
+}
+.coluna-tres {
+  margin-top: 44px;
+}
+.Idade,
+.Genero,
+.Altura,
+.Peso,
+.Atividade {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: #1e1e1e;
+}
+.idade,
+.peso,
+.altura,
+.atividade,
+.genero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 12px 12px 16px;
+  gap: 8px;
+  isolation: isolate;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.botao-form {
+  margin-top: 117px;
+  color: white;
+  width: 247px;
+  min-width: 240px;
+  height: 40px;
+  background: #7b9f7c;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+}
+.Genero,
+.Altura {
+  margin-top: 40px;
+}
+.resultado {
+  display: flex;
+  margin-left: 106px;
+  margin-top: 106px;
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 40px;
+  line-height: 150%;
+  color: #5a7756;
+}
+.colunas-resultados {
+  display: flex;
+  flex-direction: row;
+  gap: 87px;
+  margin-left: 106px;
+  margin-top: 85px;
+}
+.resultado-sem,
+.resultado-com {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  text-align: center;
+  color: #1e1e1e;
+}
+.Resultado-com,
+.Resultado-sem {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 12px 12px 12px 16px;
+  gap: 8px;
+  isolation: isolate;
+  width: 247px;
+  min-width: 240px;
+  height: 40px;
+  background: #ffffff;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+.coluna-resultado-com {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.caixa-dieta {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 15px;
+  margin-left: 125px;
+  margin-right: 125px;
+}
+.titulo-conteudo-dieta {
+  font-family: "Montserrat";
+  cursor: pointer;
+  padding: 10px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
+}
+.lista {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.conteudo {
+  font-family: "Montserrat";
+  display: none;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-left: 4px solid #407240b9;
+  margin-top: 5px;
+  border-radius: 5px;
+  margin-top: 30px;
+  overflow-x: auto;
+  position: fixed;
+  top: 25px;
+  right: 20px;
+  left: 20px;
+  z-index: 1000;
+}
+.texto-dieta {
+  margin-top: 35px;
+}
+
+table {
+  margin-top: 00px;
+  width: 80%;
+  border-collapse: collapse;
+  margin: 20px auto;
+  background-color: rgb(255, 255, 255);
+}
+th,
+td {
+  border: 1px solid #ffffff;
+  padding: 10px;
+  text-align: center;
+  color: #000000de;
+}
+th {
+  background-color: #f2f2f2;
+}
+tr:hover {
+  background-color: #e0f7fa;
+}
+
+.Titulo-dieta {
+  font-family: "Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 120%;
+  color: #c4fbbc;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+.categoria-dieta {
+  font-family: "Montserrat";
+  font-style: normal;
+  color: #5a7756;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-top: 70px;
+}
+.alinhamento-dietas {
+  background-color: #599950;
+}
+.dietas-diversas {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.fototopodieta {
+  width: 100%;
+  background: url(alimentosdietas.png);
+}
+.fundo-titulo-dieta {
+  background-color: #599950;
+  padding: 0px;
+  justify-content: center;
+  height: 90px;
+}
+.geral-dietas {
+  width: 230px;
+  height: 230px; /* 2 2 */
+}
+@media (max-width: 768px) {
+  .navegação {
+    display: none;
+  }
+  .titulo {
+    font-size: 40px;
+  }
+  .funcoes {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .sobre {
+    margin-top: 150px;
+  }
+  .informacoes-calculo,
+  .titulo-calculo-basal,
+  .subtitulo-calculo-basal,
+  .paragrafo-calculo-basal,
+  .vamos-calcular {
+    margin-left: 0px;
+  }
+  .titulo-calculo-basal,
+  .subtitulo-calculo-basal,
+  .vamos-calcular {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+  }
+  .paragrafo-calculo-basal {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 20px;
+  }
+  .botao-form {
+    margin-top: 44px;
+  }
+  .coluna-tres {
+    margin-top: 0px;
+  }
+  .paragrafo-sobre,
+  .paragrafo-objetivo {
+    padding: 30px;
+    text-align: justify;
+    /* Percebe-se uma crescente no percentual do consumo de alimentos ultraprocessados, os chamados fast foods, alguns dos fatores que podem ter acarretado nesse aumento se derem devido a praticidade de realizar uma refeição durante a falta de tempo em decorrência de uma rotina agitada. Esses alimentos, principalmente a carne vermelha, tem uma demanda muito grande de recursos naturais e ambientais para serem produzidos, emitindo valores consideráveis de gases de efeito estufa na atmosfera, sendo esses, 19% de todos os gases emitidos, assim como demandam uma alta quantia de água para produção quando comparados com os outros alimentos e demandando grandes quantidades de terra, que estão associados diretamente com o desflorestamento e a perda da biodiversidade. */
+  }
+  .fundo-paragrafo {
+    padding: 10px;
+  }
+  .dados {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0px;
+    gap: 44px;
+  }
+  .colunas-resultados,
+  .resultado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0px;
+  }
+  /* menu mobile */
+  .btn-abrir-menu i {
+    color: rgb(87, 134, 87);
+    font-size: 40px;
+    display: block;
+  }
+  .menu-mobile {
+    background-color: white;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 99999;
+    width: 0%;
+    overflow: hidden;
+    transition: 0.5s;
+    display: block;
+  }
+  .menu-mobile.abrir-menu {
+    width: 70%;
+  }
+  .menu-mobile.abrir-menu ~ .overlay-menu {
+    display: block;
+  }
+  .menu-mobile .btn-fechar i {
+    color: rgb(108, 168, 108);
+    font-size: 30px;
+    padding: 20px 4%;
+    cursor: pointer;
+  }
+  .menu-mobile ul {
+    text-align: right;
+  }
+  .menu-mobile ul li {
+    color: white;
+    font-weight: 300;
+    padding: 20px 4%;
+    display: block;
+  }
+
+  .menu-mobile ul li:hover {
+    background-color: #b0eea6;
+    cursor: pointer;
+  }
+  .overlay-menu {
+    background-color: #000000de;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 99998;
+    display: none;
+  }
+  .bi-list {
+    display: flex;
+    align-items: end;
+    justify-content: end;
+    position: fixed;
+    top: 20px;
+  }
+  .Acessar-botao-celular,
+  .Calculo-botao-celular,
+  .Tipos-botao-celular,
+  .Inicio-botao-celular {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: rgb(72, 129, 72);
+    cursor: pointer;
+  }
+  .Titulo-dieta {
+    font-size: 35px;
+  }
+  .caixa-dieta {
+    margin-left: 0px;
+    margin-right: 0px;
+  }
+  .categoria-dieta {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .dietas-diversas {
+    flex-direction: column;
+  }
+  table {
+    margin-top: 00px;
+    width: 0%;
+    margin: 20px auto;
+    background-color: rgb(255, 255, 255);
+    font-size: 10px;
+  }
+  th,
+  td {
+    border: 1px solid #ffffff;
+    padding: 5px;
+    text-align: center;
+    color: #000000de;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  tr:hover {
+    background-color: #e0f7fa;
+  }
+}

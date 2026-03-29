@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fast fit</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&display=swap"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <section class="site">
+      <div class="navegação">
+        <img src="Limao.png" alt="Logo" class="logo" />
+        <button class="Calculo-botao" onclick="calculo()">Cálculo Basal</button>
+        <p class="Barra1">|</p>
+        <button class="Tipos-botao" onclick="tipos()">Tipos de Planos</button>
+        <p class="Barra2">|</p>
+        <button class="Inicio-botao" onclick="inicio()">Início</button>
+        <p class="Barra3">|</p>
+        <button class="Acessar-botao" onclick="acessar()">Acessar</button>
+      </div>
+      <div class="tela-login">
+        <form>
+          <h1>Entrar na Plataforma</h1>
+          <div>
+            <input placeholder="Email" type="email" required />
+            <img
+              width="20"
+              height="20"
+              src="https://img.icons8.com/puffy-filled/32/user.png"
+              alt="user"
+            />
+          </div>
+          <div>
+            <input placeholder="Senha" type="password" required />
+            <img
+              width="20"
+              height="20"
+              src="https://img.icons8.com/metro/26/lock.png"
+              alt="lock"
+            />
+            <a href="#">Esqueci a minha senha</a>
+          </div>
+          <button type="submit">Entrar</button>
+          <div>
+            <p>Não está cadastrado ? <a href="#">Cadastrar</a></p>
+          </div>
+        </form>
+      </div>
+      <div class="btn-abrir-menu" id="btn-menu">
+        <i class="bi bi-list"></i>
+      </div>
+      <div class="menu-mobile" id="menu-mobile">
+        <div class="btn-fechar">
+          <i class="bi bi-x-lg"></i>
+        </div>
+        <div>
+          <ul>
+            <li>
+              <button class="Calculo-botao-celular" onclick="calculo()">
+                Cálculo Basal
+              </button>
+            </li>
+            <li>
+              <button class="Tipos-botao-celular" onclick="tipos()">
+                Tipos de Planos
+              </button>
+            </li>
+            <li>
+              <button class="Inicio-botao-celular" onclick="inicio()">
+                Início
+              </button>
+            </li>
+            <li>
+              <button class="Acessar-botao-celular" onclick="acessar()">
+                Acessar
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="overlay-menu" id="overlay-menu"></div>
+      <div class="pagina-inicial ativa" id="pagina-inicial">
+        <img src="Alimentos.png" class="imagem-alimentos" />
+        <h1 class="titulo">Funcionalidades!</h1>
+        <div class="funcoes">
+          <div class="calculo">
+            <h2 class="titulo-calculo">Cálculo</h2>
+            <p class="paragrafo-calculo">
+              Calcule os nutrientes das suas <br />refeições!
+            </p>
+            <button class="calculo-botao-imagem" onclick="calculo()">
+              <img src="Calculo.png" class="imagem-calculo" />
+            </button>
+          </div>
+          <div class="assistente">
+            <h2 class="titulo-assistente">Assistente</h2>
+            <p class="paragrafo-assistente">
+              Tire dúvidas com a nossa <br />assistente!
+            </p>
+            <img src="Assistente.png" class="imagem-assistente" />
+          </div>
+          <div class="dieta">
+            <h2 class="titulo-dieta">Planos</h2>
+            <p class="paragrafo-dieta">
+              Faça um plano alimentar para <br />você!
+            </p>
+            <button class="calculo-botao-imagem" onclick="tipos()">
+              <img src="Plano.png" class="imagem-dieta" />
+            </button>
+          </div>
+        </div>
+        <div class="sobre">
+          <div class="sobre-nos">
+            <h1 class="Sobre-Nos">Quem somos?</h1>
+            <div class="fundo-paragrafo">
+            <p class="paragrafo-sobre-nos">Somos um conjunto de estudantes que busca a valorização da alimentação saudável através da informação por meios comunicativos. Com isso, realizamos este site para expandir o conhecimento obtido do projeto, junto de pesquisas com nutricionistas e parcerias com academias. Logo, buscamos diminuir o impacto negativo da má alimentação na saúde pública no cenário brasileiro, reduzindo os índices de obesidade e outros problemas que estejam relacionados à má nutrição, promovendo um estilo de vida mais equilibrado para as pessoas que precisam de tempo ou de acesso a opções de alimentação saudável. </p>
+            </div>
+          </div>
+          <div class="introducao">
+            <h1 class="introducao-sobre">Introdução</h1>
+            <div class="fundo-paragrafo">
+              <p class="paragrafo-sobre">
+                Percebe-se uma crescente no percentual do consumo de alimentos
+                ultraprocessados, os chamados fast foods, alguns dos fatores que
+                podem ter acarretado nesse aumento se derem devido a praticidade
+                de realizar uma refeição durante a falta de tempo em decorrência
+                de uma rotina agitada. Esses alimentos, principalmente a carne
+                vermelha, tem uma demanda muito grande de recursos naturais e
+                ambientais para serem produzidos, emitindo valores consideráveis
+                de gases de efeito estufa na atmosfera, sendo esses, 19% de
+                todos os gases emitidos, assim como demandam uma alta quantia de
+                água para produção quando comparados com os outros alimentos e
+                demandando grandes quantidades de terra, que estão associados
+                diretamente com o desflorestamento e a perda da biodiversidade.
+              </p>
+            </div>
+          </div>
+          <div class="objetivo">
+            <h1 class="objetivo-sobre">Objetivos</h1>
+            <div class="fundo-paragrafo">
+              <p class="paragrafo-objetivo">
+                Tendo em mente da atual problemática alimentícia, nosso projeto
+                irá surgir como uma proposta inovadora, sendo ele um site em que
+                se é possível criar sugestões de cardápios oferecendo refeições
+                rápidas, com o diferencial de serem nutritivas e balanceadas,
+                contendo os nutrientes essenciais para a preservação de um corpo
+                saudável, como proteínas magras, fibras, vitaminas e minerais.
+                Logo, buscamos diminuir o impacto negativo da má alimentação na
+                saúde pública no cenário brasileiro, reduzindo os índices de
+                obesidade e outros problemas que estejam relacionados à má
+                nutrição, promovendo mutualmente um estilo de vida mais
+                equilibrado para as pessoas que carecem de tempo ou acesso a
+                opções de alimentação saudável. Além do desenvolvimento de um
+                cardápio que atenda às necessidades nutricionais buscamos
+                permitir que o usuário possa escolher se busca pelo
+                emagrecimento ou apenas manter a saúde em equilíbrio. Ademais,
+                essas opções devem ser acessíveis em termos de preço, para que a
+                implementação a esse novo modelo de alimentação saudável não
+                seja somente um privilégio de poucas pessoas, mas sim uma
+                alternativa viável para a grande maioria.
+              </p>
+            </div>
+          </div>
+          <div class="redes-sociais">
+            <img
+              src="imagem-sobrenos.png"
+              alt="Redes sociais"
+              class="imagem-redes-sociais"
+            />
+            <h1 class="Sobre-nos">Sobre nós</h1>
+            <p class="paragrafo-redes-sociais">
+              você pode nós acompanhar em outras plataformas!
+            </p>
+            <a
+              href="https://www.instagram.com/_fastfitt/?igsh=MWlocDBndmsydjd0NQ%3D%3D#"
+              target="_blank"
+            >
+              <img src="instagram.png" alt="Instagram" class="rede-social" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="Pagina-calculo" id="pagina-calculo">
+        <div class="pagina-calculo">
+          <img src="alimentosvariado.png" class="imagem-alimentos-variado" />
+          <div class="informacoes-calculo"></div>
+          <h1 class="titulo-calculo-basal">Taxa Metabólica Basal</h1>
+          <h3 class="subtitulo-calculo-basal">O que é?</h3>
+          <p class="paragrafo-calculo-basal">
+            A taxa (TMB) é um valor necesário para o seu corpo, que é medida por
+            <br />calorias extraída pelo nosso corpo através de proteínas,
+            gorduras e <br />carboidratos.
+          </p>
+          <h1 class="vamos-calcular">Vamos calcular?</h1>
+        </div>
+        <div class="dados">
+          <div class="coluna-um">
+            <label id="Idade" class="Idade"
+              >De acordo com a sua idade, ela <br />pode diminuir a taxa ao
+              passar <br />dos anos!</label
+            >
+            <input
+              type="number"
+              id="idade"
+              name="idade"
+              class="idade"
+              placeholder="idade"
+              onkeydown="return event.key !== 'e'"
+            />
+            <label class="Genero"
+              >A sua influência hormonal e <br />composição corporal afeta no
+              <br />resultado!</label
+            >
+            <select id="genero" name="escolhaGenero" class="genero">
+              <option value="homem">Homem</option>
+              <option value="mulher">Mulher</option>
+            </select>
+          </div>
+          <div class="coluna-dois">
+            <label id="Peso" class="Peso"
+              >Pode ter uma taxa maior ou <br />menor, de acordo com o seu
+              <br />peso!</label
+            >
+            <input
+              type="number"
+              id="peso"
+              name="Peso"
+              class="peso"
+              placeholder="Peso (kg)"
+              onkeydown="return event.key !== 'e'"
+            />
+            <label id="Altura" class="Altura"
+              >A taxa depende da sua <br />superfície corporal, ela pode
+              <br />exigir mais ou menos energia!</label
+            >
+            <input
+              type="number"
+              id="altura"
+              name="altura"
+              class="altura"
+              placeholder="Altura (cm)"
+              onkeydown="return event.key !== 'e'"
+            />
+          </div>
+          <div class="coluna-tres">
+            <label id="Atividade" class="Atividade"
+              >Você faz alguma atividade física?</label
+            >
+            <select id="atividade" name="escolhaAtividade" class="atividade">
+              <option value="Nenhuma">Nenhuma</option>
+              <option value="Atividade-moderada">Atividade moderada</option>
+              <option value="Atividade-intensa">Atividade intensa</option>
+            </select>
+            <button onclick="calcular()" type="button" class="botao-form">
+              CALCULAR
+            </button>
+          </div>
+        </div>
+        <h1 class="resultado" id="resultado">Resultados:</h1>
+        <div class="colunas-resultados">
+          <div class="coluna-resultado-sem">
+            <p class="resultado-sem">
+              RESULTADO SEM ROTINA <br />E SEM ATIVIDADE FÍSICA
+            </p>
+            <p class="Resultado-sem" id="Resultado-sem"></p>
+          </div>
+          <div class="coluna-resultado-com">
+            <p class="resultado-com">
+              RESULTADO, CONSIDERANDO ROTINA <br />
+              E, CASO SIM, COM ATIVIDADE FÍSICA
+            </p>
+            <p class="Resultado-com" id="Resultado-com"></p>
+          </div>
+        </div>
+      </div>
+      <div class="Pagina-dietas" id="Pagina-dietas">
+        <div class="alinhamento-dietas">
+          <img src="alimentosdietas.png" class="fototopodieta" />
+          <div class="fundo-titulo-dieta">
+            <h1 class="Titulo-dieta">Temos planos diversos!</h1>
+          </div>
+        </div>
+        <div class="lista">
+          <!-- ========================================================= -->
+          <!-- 🥗 DIETAS PARA PERDA DE PESO -->
+          <!-- ========================================================= -->
+          <h2 class="categoria-dieta">Dietas para Perda de Peso</h2>
+          <div class="dietas-diversas">
+            <!-- Dieta Cetogênica -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="cetogenica.png"
+                  alt="Dieta Cetogênica"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> perda de peso rápida, controle de
+                  glicemia.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode causar fadiga,
+                  constipação.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> baseada em alto consumo de
+                  gorduras e baixo de carboidratos.
+                </p>
+                <table class="tabela-dieta">
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Ovos com bacon</td>
+                      <td>Omelete com queijo e espinafre</td>
+                      <td>Iogurte natural com chia</td>
+                      <td>Café preto + ovos mexidos</td>
+                      <td>Smoothie de abacate com coco</td>
+                      <td>Queijo + castanhas</td>
+                      <td>Panqueca de farinha de amêndoas</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Peixe com molho de limão e salada</td>
+                      <td>Frango grelhado com abobrinha</td>
+                      <td>Hambúrguer caseiro sem pão + salada</td>
+                      <td>Bife com manteiga + legumes assados</td>
+                      <td>Frango com creme de queijo e espinafre</td>
+                      <td>Salada com bacon, ovo e azeite</td>
+                      <td>Frango com cogumelos</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Frango com creme de leite e brócolis</td>
+                      <td>Salmão com couve-flor gratinada</td>
+                      <td>Frango ao curry com brócolis</td>
+                      <td>Tilápia com purê de couve-flor</td>
+                      <td>Camarão com alho e abobrinha</td>
+                      <td>Carne de porco com repolho</td>
+                      <td>Pizza cetogênica com base de couve</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Low Carb -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="lowcarb.png"
+                  alt="Dieta Low Carb"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> perda de peso, controle da
+                  glicemia.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode causar cansaço e
+                  irritabilidade.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> reduz o consumo de carboidratos e
+                  aumenta proteínas e gorduras.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Iogurte natural com coco ralado</td>
+                      <td>Ovos mexidos com queijo</td>
+                      <td>Iogurte com chia e coco</td>
+                      <td>Smoothie de abacate</td>
+                      <td>Panqueca de farinha de amêndoas</td>
+                      <td>Queijo + castanhas</td>
+                      <td>Ovos com bacon</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Frango ao curry com brócolis</td>
+                      <td>Frango grelhado com salada verde</td>
+                      <td>Carne magra com abobrinha</td>
+                      <td>Hambúrguer sem pão + salada</td>
+                      <td>Frango com cogumelos</td>
+                      <td>Tabule low carb com carne magra</td>
+                      <td>Peixe com salada de rúcula</td>
+                    </tr>
+                    <tr>
+                      <td>Jantar</td>
+                      <td>Pizza low carb com base de couve</td>
+                      <td>Peixe com legumes assados</td>
+                      <td>Omelete com espinafre</td>
+                      <td>Tilápia com purê de couve-flor</td>
+                      <td>Salada de folhas com ovo cozido</td>
+                      <td>Sopa de legumes com frango</td>
+                      <td>Omelete com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta WW -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img src="ww.png" alt="Dieta WW" class="geral-dietas" />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> flexibilidade alimentar, suporte
+                  comunitário.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode exigir acompanhamento
+                  constante e assinatura.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> sistema de pontos para controlar a
+                  ingestão de alimentos.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Iogurte + granola sem açúcar</td>
+                      <td>Iogurte com frutas e granola leve</td>
+                      <td>Pão integral com queijo branco</td>
+                      <td>Smoothie de frutas com linhaça</td>
+                      <td>Frutas + castanhas</td>
+                      <td>Panqueca integral com mel</td>
+                      <td>Torrada com abacate</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral com carne magra</td>
+                      <td>Frango grelhado com arroz integral</td>
+                      <td>Peixe com batata e salada</td>
+                      <td>Carne magra com legumes</td>
+                      <td>Arroz integral com lentilhas</td>
+                      <td>Tabule com frango</td>
+                      <td>Peixe assado com salada</td>
+                    </tr>
+                    <tr>
+                      <td>Jantar</td>
+                      <td>Salada de folhas com grãos</td>
+                      <td>Sopa de legumes com torrada light</td>
+                      <td>Omelete com espinafre</td>
+                      <td>Salada de grãos com ovo cozido</td>
+                      <td>Frango desfiado com purê de batata</td>
+                      <td>Sopa de quinoa com legumes</td>
+                      <td>Omelete com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Volumétrica -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="volumétrica.png"
+                  alt="Dieta Volumétrica"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> saciedade com poucas calorias,
+                  perda de peso sustentável.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode exigir preparo de refeições
+                  volumosas.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> prioriza alimentos com baixa
+                  densidade calórica e alto volume.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Iogurte + granola leve</td>
+                      <td>Frutas com iogurte desnatado</td>
+                      <td>Smoothie de frutas com aveia</td>
+                      <td>Panqueca de banana</td>
+                      <td>Iogurte com chia e morango</td>
+                      <td>Frutas + castanhas</td>
+                      <td>Torrada integral com abacate</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Salada de grãos com frango</td>
+                      <td>Sopa de legumes + salada</td>
+                      <td>Arroz integral com frango e legumes</td>
+                      <td>Tabule com carne magra</td>
+                      <td>Lasanha de berinjela com ricota</td>
+                      <td>Peixe com batata-doce e salada</td>
+                      <td>Arroz integral com legumes</td>
+                    </tr>
+                    <tr>
+                      <td>Jantar</td>
+                      <td>Sopa de legumes com torrada</td>
+                      <td>Omelete com vegetais</td>
+                      <td>Sopa de abóbora com torrada</td>
+                      <td>Salada de folhas com ovo cozido</td>
+                      <td>Sopa de lentilha com couve</td>
+                      <td>Omelete com espinafre</td>
+                      <td>Sopa de quinoa com vegetais</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Jejum Intermitente -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="intermitente.png"
+                  alt="Jejum Intermitente"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> perda de peso, melhora da
+                  sensibilidade à insulina.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode causar fome excessiva e
+                  queda de energia.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> alterna períodos de alimentação
+                  com períodos de jejum.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral com frango</td>
+                      <td>Frango grelhado com salada</td>
+                      <td>Arroz integral com carne magra</td>
+                      <td>Tabule com frango</td>
+                      <td>Quinoa com legumes</td>
+                      <td>Lasanha de berinjela</td>
+                      <td>Peixe assado com salada</td>
+                    </tr>
+                    <tr>
+                      <td>Jantar</td>
+                      <td>Pizza de vegetais com massa integral</td>
+                      <td>Peixe com legumes</td>
+                      <td>Omelete com espinafre</td>
+                      <td>Sopa de legumes com torrada</td>
+                      <td>Tilápia com purê de batata-doce</td>
+                      <td>Salada de folhas com ovo cozido</td>
+                      <td>Omelete com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+          <!-- fim grupo perda de peso -->
+
+          <!-- ========================================================= -->
+          <!-- ❤️ DIETAS PARA SAÚDE E LONGEVIDADE -->
+          <!-- ========================================================= -->
+          <h2 class="categoria-dieta">Dietas para Saúde e Longevidade</h2>
+          <div class="dietas-diversas">
+            <!-- Dieta Mediterrânea -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="mediterranea.png"
+                  alt="Dieta Mediterrânea"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> melhora da saúde cardiovascular,
+                  prevenção de doenças crônicas.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode ser cara e exigir tempo para
+                  preparo.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> rica em azeite, peixes, vegetais,
+                  grãos e frutas.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Frutas + iogurte natural</td>
+                      <td>Iogurte com frutas e aveia</td>
+                      <td>Pão integral com azeite e tomate</td>
+                      <td>Frutas frescas + castanhas</td>
+                      <td>Smoothie de frutas vermelhas</td>
+                      <td>Torrada integral com abacate</td>
+                      <td>Panqueca de aveia com mel</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral com lentilhas e salada</td>
+                      <td>Salada de grão-de-bico com atum</td>
+                      <td>Espaguete integral com legumes</td>
+                      <td>Arroz integral com frango e salada</td>
+                      <td>Salada de quinoa com frango</td>
+                      <td>Tabule com carne magra</td>
+                      <td>Lasanha de berinjela com ricota</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Pizza de vegetais com massa integral</td>
+                      <td>Peixe grelhado com legumes</td>
+                      <td>Sopa de lentilha com pão integral</td>
+                      <td>Omelete com espinafre e tomate</td>
+                      <td>Sardinha com batata e rúcula</td>
+                      <td>Salada de folhas com grãos e ovo</td>
+                      <td>Peixe assado com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Dash -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img src="dash.png" alt="Dieta Dash" class="geral-dietas" />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> controle da pressão arterial,
+                  melhora da saúde do coração.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode exigir restrição de sal e
+                  adaptação alimentar.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> focada em alimentos com baixo teor
+                  de sódio e ricos em nutrientes.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Iogurte com frutas</td>
+                      <td>Pão integral com queijo branco</td>
+                      <td>Frutas frescas + aveia</td>
+                      <td>Smoothie de frutas</td>
+                      <td>Iogurte + granola sem açúcar</td>
+                      <td>Torrada com abacate</td>
+                      <td>Frutas com castanhas</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Peixe grelhado com legumes</td>
+                      <td>Arroz integral com frango e salada</td>
+                      <td>Lasanha de berinjela com ricota</td>
+                      <td>Salada de grãos com legumes</td>
+                      <td>Carne magra com purê de batata</td>
+                      <td>Arroz integral com lentilhas</td>
+                      <td>Tabule com frango</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Sopa de legumes com torrada integral</td>
+                      <td>Omelete com vegetais</td>
+                      <td>Salada de folhas e ovo cozido</td>
+                      <td>Sopa de quinoa com legumes</td>
+                      <td>Peixe assado com batata</td>
+                      <td>Omelete com espinafre</td>
+                      <td>Sopa de abóbora com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Mind -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img src="mind.png" alt="Dieta Mind" class="geral-dietas" />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> melhora da saúde cerebral,
+                  prevenção do Alzheimer.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode exigir disciplina
+                  alimentar.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> combinação da dieta mediterrânea
+                  com a DASH, foca na saúde do cérebro.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Frutas vermelhas com aveia</td>
+                      <td>Iogurte natural com chia</td>
+                      <td>Smoothie de frutas e castanhas</td>
+                      <td>Pão integral com azeite e tomate</td>
+                      <td>Panqueca integral com frutas</td>
+                      <td>Frutas com iogurte</td>
+                      <td>Ovos mexidos com espinafre</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral com lentilhas</td>
+                      <td>Frango grelhado com salada verde</td>
+                      <td>Salada de grãos e legumes</td>
+                      <td>Peixe com purê de batata-doce</td>
+                      <td>Arroz integral com legumes</td>
+                      <td>Tabule com frango</td>
+                      <td>Lasanha de berinjela</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Sopa de legumes</td>
+                      <td>Omelete com vegetais</td>
+                      <td>Peixe assado com salada</td>
+                      <td>Sopa de lentilha</td>
+                      <td>Salada de folhas e grãos</td>
+                      <td>Pizza integral de vegetais</td>
+                      <td>Omelete com espinafre</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Flexitariana -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="flexitariana.png"
+                  alt="Dieta Flexitariana"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> equilíbrio nutricional e
+                  sustentabilidade.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> exige planejamento alimentar para
+                  evitar deficiências.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> prioriza alimentos vegetais, mas
+                  permite consumo ocasional de carne.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Iogurte com frutas</td>
+                      <td>Panqueca integral</td>
+                      <td>Smoothie de frutas</td>
+                      <td>Frutas com granola</td>
+                      <td>Pão integral com queijo branco</td>
+                      <td>Frutas vermelhas + chia</td>
+                      <td>Ovos com vegetais</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral com legumes</td>
+                      <td>Salada de grãos</td>
+                      <td>Tabule com frango</td>
+                      <td>Lasanha de berinjela</td>
+                      <td>Peixe com purê</td>
+                      <td>Carne magra com legumes</td>
+                      <td>Salada de quinoa</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Sopa de legumes</td>
+                      <td>Salada com grãos</td>
+                      <td>Omelete com vegetais</td>
+                      <td>Pizza integral de vegetais</td>
+                      <td>Sopa de lentilha</td>
+                      <td>Salada verde</td>
+                      <td>Omelete com legumes</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Dieta Plant Based -->
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="plantbased.png"
+                  alt="Dieta Plant Based"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> melhora a digestão e reduz
+                  inflamações.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode exigir suplementação de
+                  B12.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> prioriza alimentos de origem
+                  vegetal, evitando ultraprocessados.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Frutas + aveia</td>
+                      <td>Smoothie verde</td>
+                      <td>Panqueca de aveia</td>
+                      <td>Frutas com chia</td>
+                      <td>Tapioca com banana</td>
+                      <td>Granola + leite vegetal</td>
+                      <td>Frutas vermelhas + castanhas</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz integral + feijão + legumes</td>
+                      <td>Grão-de-bico com legumes</td>
+                      <td>Lasanha de berinjela</td>
+                      <td>Tofu com legumes</td>
+                      <td>Arroz com lentilha</td>
+                      <td>Salada de quinoa</td>
+                      <td>Feijoada vegana</td>
+                    </tr>
+                    <tr>
+                      <td>Janta</td>
+                      <td>Sopa de legumes</td>
+                      <td>Salada com tofu</td>
+                      <td>Hambúrguer de grão-de-bico</td>
+                      <td>Sopa de lentilha</td>
+                      <td>Pizza integral de legumes</td>
+                      <td>Tabule de quinoa</td>
+                      <td>Omelete vegana de grão-de-bico</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- ========================================================= -->
+          <!-- 💪 DIETA PARA GANHO DE MASSA MUSCULAR -->
+          <!-- ========================================================= -->
+          <h2 class="categoria-dieta">Dieta para Ganho de Massa Muscular</h2>
+          <div class="dietas-diversas">
+            <div class="caixa-dieta">
+              <div class="titulo-conteudo-dieta" onclick="toggleConteudo(this)">
+                <img
+                  src="hipertrofia.png"
+                  alt="Dieta para Hipertrofia"
+                  class="geral-dietas"
+                />
+              </div>
+              <div class="conteudo">
+                <p class="texto-dieta">
+                  <strong>Benefícios:</strong> ganho de massa muscular,
+                  recuperação pós-treino.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Malefícios:</strong> pode causar ganho de gordura se
+                  mal planejada.<br />
+                </p>
+                <p class="texto-dieta">
+                  <strong>Descrição:</strong> prioriza proteínas, carboidratos
+                  complexos e calorias suficientes para o anabolismo.
+                </p>
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Refeições</th>
+                      <th>Domingo</th>
+                      <th>Segunda-feira</th>
+                      <th>Terça-feira</th>
+                      <th>Quarta-feira</th>
+                      <th>Quinta-feira</th>
+                      <th>Sexta-feira</th>
+                      <th>Sábado</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Café da manhã</td>
+                      <td>Ovos com aveia e frutas</td>
+                      <td>Pão integral com frango desfiado</td>
+                      <td>Panqueca de aveia com banana</td>
+                      <td>Iogurte + granola + frutas</td>
+                      <td>Ovos mexidos com pão integral</td>
+                      <td>Vitamina de banana com aveia</td>
+                      <td>Tapioca com queijo e frutas</td>
+                    </tr>
+                    <tr>
+                      <td>Almoço</td>
+                      <td>Arroz, feijão e frango grelhado</td>
+                      <td>Macarrão integral com carne magra</td>
+                      <td>Peixe com batata e legumes</td>
+                      <td>Frango grelhado com arroz integral</td>
+                      <td>Carne magra com purê de batata</td>
+                      <td>Arroz integral com frango e legumes</td>
+                      <td>Feijoada light com arroz integral</td>
+                    </tr>
+                    <tr>
+                      <td>Jantar</td>
+                      <td>Omelete com legumes</td>
+                      <td>Panqueca de frango</td>
+                      <td>Peixe com legumes</td>
+                      <td>Frango com batata-doce</td>
+                      <td>Carne com arroz integral</td>
+                      <td>Omelete com queijo</td>
+                      <td>Pizza integral de frango</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
